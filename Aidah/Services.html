@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="just.css">
+    <title>Services & Resources - Lucent-Horizon</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f0f8ff; }
+        header { background-color: #4a90e2; color: white; padding: 1rem; text-align: center; }
+        nav { background-color: #357abd; padding: 0.5rem; }
+        nav ul { list-style-type: none; padding: 0; margin: 0; display: flex; justify-content: center; }
+        nav li { margin: 0 1rem; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        main { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; background-color: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #4a90e2; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        form { background-color: white; padding: 1rem; border-radius: 5px; margin: 1rem 0; }
+        label { display: block; margin: 0.5rem 0 0.2rem; }
+        input, select { padding: 0.5rem; margin-bottom: 1rem; width: 100%; max-width: 300px; }
+        .disclaimer { font-size: 0.8rem; color: #666; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Services & Resources</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services/Resources</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Available Support Services</h2>
+            <p><strong>Important:</strong> These services are not intended to replace professional medical care but to connect you with appropriate support and resources.</p>
+            
+            <h3>Steps to Get Help</h3>
+            <ol>
+                <li>Identify what you're struggling with</li>
+                <li>Reach out using our contact form or helpline</li>
+                <li>Speak with a trained support person</li>
+                <li>Get connected with appropriate resources</li>
+                <li>Begin your journey to better mental health</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Types of Services Available</h3>
+            <ul>
+                <li>Peer Counseling Sessions</li>
+                <li>24/7 Crisis Hotline</li>
+                <li>Mental Health Workshops</li>
+                <li>Downloadable Self-Help Guides</li>
+                <li>School Awareness Programs</li>
+                <li>Community Support Groups</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Helpline Directory</h3>
+            <table>
+                <caption>Available Mental Health Support Services</caption>
+                <thead>
+                    <tr>
+                        <th>Service Name</th>
+                        <th>Available Time</th>
+                        <th>Contact Channel</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lucent-Horizon Helpline</td>
+                        <td>24/7</td>
+                        <td>Phone: 1-800-HELP-NOW</td>
+                        <td>Free, confidential support</td>
+                    </tr>
+                    <tr>
+                        <td>Peer Counseling</td>
+                        <td>Mon-Fri: 3pm-9pm</td>
+                        <td>Online chat or in-person</td>
+                        <td>Book appointments in advance</td>
+                    </tr>
+                    <tr>
+                        <td>Crisis Text Line</td>
+                        <td>24/7</td>
+                        <td>Text: HELP to 741741</td>
+                        <td>Immediate crisis support</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Youth Support Center</td>
+                        <td>Mon-Thu: 9am-7pm</td>
+                        <td>Phone: 555-0123</td>
+                        <td rowspan="2">Multiple services available</td>
+                    </tr>
+                    <tr>
+                        <td>Fri: 9am-5pm</td>
+                        <td>Email: youth@support.org</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h3>Request Resource List</h3>
+            <form action="resource-response.html" method="get" target="_blank">
+                <label for="user-email">Your Email:</label>
+                <input type="email" id="user-email" name="email" required>
+                
+                <label for="resource-type">Type of Resources Needed:</label>
+                <select id="resource-type" name="resource_type">
+                    <option value="anxiety">Anxiety Management</option>
+                    <option value="depression">Depression Support</option>
+                    <option value="stress">Stress Reduction</option>
+                    <option value="relationships">Healthy Relationships</option>
+                    <option value="crisis">Crisis Resources</option>
+                </select>
+                
+                <input type="submit" value="Get Resources">
+            </form>
+        </section>
+
+        <section>
+            <h3>External Mental Health Resources</h3>
+            <iframe src="https://www.who.int/health-topics/mental-health" width="100%" height="400" style="border: 1px solid #ccc;" title="WHO Mental Health Resources"></iframe>
+        </section>
+
+        <p class="disclaimer"><small><em>Note: In emergency situations, please call your local emergency services or go to the nearest hospital.</em></small></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lucent-Horizon Youth Mental Health Campaign. All rights reserved.</p>
+        <p>Contact: info@lucent-horizon.org | Helpline: 1-800-HELP-NOW</p>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="about.html">About</a> | 
+            <a href="services.html">Services</a> | 
+            <a href="gallery.html">Gallery</a> | 
+            <a href="contact.html">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>
